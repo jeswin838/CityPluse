@@ -1,0 +1,249 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-soft: #6C7BFF;
+  --lavender-soft: #9C8CFF;
+  --mint-soft: #7ED7C1;
+  --sky-soft: #73C2FB;
+  --orange-soft: #FFB86C;
+
+  --glass-bg: rgba(255, 255, 255, 0.45);
+  --glass-border: rgba(255, 255, 255, 0.35);
+  --glass-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  --glass-blur: blur(25px);
+
+  --text-main: #1a202c;
+  --text-subtle: #718096;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', 'SF Pro Text', 'Satoshi', sans-serif;
+  }
+
+  body {
+    @apply antialiased;
+    background: linear-gradient(180deg, #f6f8ff 0%, #eef2ff 100%);
+    color: var(--text-main);
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-semibold tracking-tight;
+    color: var(--text-main);
+  }
+}
+
+@layer components {
+
+  /* ===== ULTRA-MINIMAL LIQUID CARD v2 ===== */
+  .liquid-card {
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+    box-shadow: var(--glass-shadow);
+    transition: all 0.25s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .liquid-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 30px 50px rgba(0, 0, 0, 0.12);
+    border-color: rgba(255, 255, 255, 0.6);
+  }
+
+  /* Soft Shine Effect */
+  .liquid-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.45) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* ===== KPI CARDS (Soft Pastels) ===== */
+  .kpi-blue {
+    background: linear-gradient(135deg, rgba(108, 123, 255, 0.05) 0%, rgba(255, 255, 255, 0.5) 100%);
+    border: 1px solid rgba(108, 123, 255, 0.15);
+  }
+
+  .kpi-mint {
+    background: linear-gradient(135deg, rgba(126, 215, 193, 0.05) 0%, rgba(255, 255, 255, 0.5) 100%);
+    border: 1px solid rgba(126, 215, 193, 0.15);
+  }
+
+  .kpi-purple {
+    background: linear-gradient(135deg, rgba(156, 140, 255, 0.05) 0%, rgba(255, 255, 255, 0.5) 100%);
+    border: 1px solid rgba(156, 140, 255, 0.15);
+  }
+
+  .kpi-orange {
+    background: linear-gradient(135deg, rgba(255, 184, 108, 0.05) 0%, rgba(255, 255, 255, 0.5) 100%);
+    border: 1px solid rgba(255, 184, 108, 0.15);
+  }
+
+  /* ===== SIDEBAR & NAV ===== */
+  .liquid-sidebar {
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    border-right: 1px solid var(--glass-border);
+  }
+
+  .nav-item {
+    @apply flex items-center gap-3 px-5 py-3 rounded-2xl transition-all duration-300 text-slate-500 font-medium;
+  }
+
+  .nav-item:hover {
+    @apply bg-slate-100/40 text-slate-800 md:translate-x-1;
+  }
+
+  .nav-active {
+    @apply text-indigo-600 shadow-sm border border-indigo-100/50 bg-indigo-50/40;
+  }
+
+  /* ===== BUTTONS ===== */
+  .btn-liquid {
+    @apply px-6 py-3 rounded-[22px] font-semibold transition-all duration-250 flex items-center gap-2;
+    background: linear-gradient(135deg, var(--primary-soft), var(--lavender-soft));
+    box-shadow: 0 10px 20px rgba(108, 123, 255, 0.2);
+    color: white;
+  }
+
+  .btn-liquid:hover {
+    @apply -translate-y-1;
+    box-shadow: 0 15px 30px rgba(108, 123, 255, 0.35);
+    filter: brightness(1.05);
+  }
+
+  /* ===== STATUS & BADGES ===== */
+  .badge-liquid {
+    @apply px-4 py-1.5 rounded-full text-[11px] font-bold tracking-wider uppercase;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+  }
+
+  /* ===== CHART WRAPPERS ===== */
+  .chart-wrapper {
+    @apply liquid-card;
+    padding: 28px;
+  }
+
+  /* ===== DECORATIVE ORBS ===== */
+  .orb {
+    @apply absolute rounded-full pointer-events-none;
+    filter: blur(120px);
+    opacity: 0.25;
+    animation: floatOrb 12s ease-in-out infinite alternate;
+  }
+
+  @keyframes floatOrb {
+    0% {
+      transform: translate(0, 0) scale(1);
+    }
+
+    100% {
+      transform: translate(30px, -30px) scale(1.1);
+    }
+  }
+
+  .orb-1 {
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, var(--primary-soft) 0%, transparent 70%);
+    top: -10%;
+    right: -5%;
+  }
+
+  .orb-2 {
+    width: 550px;
+    height: 550px;
+    background: radial-gradient(circle, var(--mint-soft) 0%, transparent 70%);
+    bottom: -10%;
+    left: -5%;
+    animation-delay: -2s;
+  }
+
+  .orb-3 {
+    width: 450px;
+    height: 450px;
+    background: radial-gradient(circle, var(--lavender-soft) 0%, transparent 70%);
+    top: 40%;
+    left: 20%;
+    animation-delay: -4s;
+  }
+
+  .orb-4 {
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, var(--orange-soft) 0%, transparent 70%);
+    bottom: 20%;
+    right: 15%;
+    animation-delay: -6s;
+  }
+
+  .orb-5 {
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, var(--sky-soft) 0%, transparent 70%);
+    top: 10%;
+    left: 45%;
+    animation-delay: -1s;
+  }
+}
+
+@layer utilities {
+  .spacing-airy {
+    @apply gap-8;
+  }
+
+  .padding-airy {
+    @apply p-8;
+  }
+
+  .glass-indigo {
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.08) 0%, transparent 100%);
+  }
+
+  .glass-mint {
+    background: linear-gradient(135deg, rgba(110, 231, 183, 0.08) 0%, transparent 100%);
+  }
+
+  .glass-coral {
+    background: linear-gradient(135deg, rgba(253, 164, 175, 0.08) 0%, transparent 100%);
+  }
+}
+
+/* Custom Scrollbar (Minimal) */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.1);
+}

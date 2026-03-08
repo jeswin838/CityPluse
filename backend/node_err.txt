@@ -1,0 +1,15 @@
+[Transit] Overpass failed: The operation was aborted due to timeout
+[Transit] Overpass failed: The operation was aborted due to timeout
+[Transit] Overpass failed: The operation was aborted due to timeout
+[Transit] Overpass failed: HTTP 504 for https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A7%5D%3B(node%5B%22highway%22%3D%22bus_stop%22%5D(around%3A2000%2C40.7128%2C-74.006)%3Bnode%5B%22railway%22%3D%22station%22%5D(around%3A2000%2C40.7128%2C-74.006)%3B)%3Bout%20count%3B
+[Transit] Overpass failed: HTTP 429 for https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A7%5D%3B(node%5B%22highway%22%3D%22bus_stop%22%5D(around%3A2000%2C40.7128%2C-74.006)%3Bnode%5B%22railway%22%3D%22station%22%5D(around%3A2000%2C40.7128%2C-74.006)%3B)%3Bout%20count%3B
+[Transit] Overpass failed: HTTP 429 for https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A7%5D%3B(node%5B%22highway%22%3D%22bus_stop%22%5D(around%3A2000%2C40.7128%2C-74.006)%3Bnode%5B%22railway%22%3D%22station%22%5D(around%3A2000%2C40.7128%2C-74.006)%3B)%3Bout%20count%3B
+[Transit] Overpass failed: HTTP 429 for https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A7%5D%3B(node%5B%22highway%22%3D%22bus_stop%22%5D(around%3A2000%2C40.7128%2C-74.006)%3Bnode%5B%22railway%22%3D%22station%22%5D(around%3A2000%2C40.7128%2C-74.006)%3B)%3Bout%20count%3B
+[Transit] Overpass failed: The operation was aborted due to timeout
+[Transit] Overpass failed: HTTP 429 for https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A7%5D%3B(node%5B%22highway%22%3D%22bus_stop%22%5D(around%3A2000%2C40.7128%2C-74.006)%3Bnode%5B%22railway%22%3D%22station%22%5D(around%3A2000%2C40.7128%2C-74.006)%3B)%3Bout%20count%3B
+[Transit] Overpass failed: The operation was aborted due to timeout
+[Transit] Overpass failed: The operation was aborted due to timeout
+[Transit] Overpass failed: HTTP 429 for https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A7%5D%3B(node%5B%22highway%22%3D%22bus_stop%22%5D(around%3A2000%2C40.7128%2C-74.006)%3Bnode%5B%22railway%22%3D%22station%22%5D(around%3A2000%2C40.7128%2C-74.006)%3B)%3Bout%20count%3B
+[Transit] Overpass failed: HTTP 429 for https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A7%5D%3B(node%5B%22highway%22%3D%22bus_stop%22%5D(around%3A2000%2C12.132492%2C78.195566)%3Bnode%5B%22railway%22%3D%22station%22%5D(around%3A2000%2C12.132492%2C78.195566)%3B)%3Bout%20count%3B
+[Transit] Overpass failed: The operation was aborted due to timeout
+[Transit] Overpass failed: The operation was aborted due to timeout

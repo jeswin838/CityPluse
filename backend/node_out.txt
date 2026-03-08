@@ -1,0 +1,897 @@
+[dotenv@17.3.1] injecting env (6) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+[Redis Emulation] In-memory cache initialized
+[CityPulse] Server running on port 5000
+MongoDB Connected: localhost
+[Startup] Fetching initial global telemetries...
+
+[CityPulse] ─── Syncing data for "New York" [12.132468, 78.195374] ───
+[Socket] Client connected: sOJM9rKf1XXn992AAAAB
+[Socket] Client connected: JbTbmydVr-fqLYyvAAAD
+[Traffic] OSRM → congestion 46%
+[Energy] Open-Meteo proxy → 553MW, 28% renewable
+[Weather] Open-Meteo → 32.5°C
+[AQI] Open-Meteo → AQI 72
+[Transit] OSM Overpass → 0 stops, 1.2min delay
+[CityPulse] ─── Sync complete: Traffic 46% | AQI 72 | 32.5°C | 553MW | Delay 1.2min ───
+[Kafka Emulation] Consumer registered for topic: traffic
+[Kafka Emulation] Consumer registered for topic: air_quality
+[Kafka Emulation] Consumer registered for topic: transport
+[Kafka Emulation] Consumer registered for topic: energy
+[Kafka Emulation] Consumer registered for topic: environment
+[Orchestration Engine] Real external API polling loop active. Streaming every 8s.
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.6°C
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Energy] Open-Meteo proxy → 483MW, 17% renewable
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.6°C | 483MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 483MW, 17% renewable
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Weather] Open-Meteo → 8.6°C
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.6°C | 483MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Weather] Open-Meteo → 8.6°C
+[Energy] Open-Meteo proxy → 483MW, 17% renewable
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.6°C | 483MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 483MW, 17% renewable
+[Weather] Open-Meteo → 8.6°C
+[AQI] Open-Meteo → AQI 30
+[Transit] Using cached data for 40.713,-74.006
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.6°C | 483MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.6°C
+[Energy] Open-Meteo proxy → 483MW, 17% renewable
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.6°C | 483MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Energy] Open-Meteo proxy → 483MW, 17% renewable
+[Weather] Open-Meteo → 8.6°C
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[AQI] Open-Meteo → AQI 30
+[Traffic] OSRM → congestion 81%
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.6°C | 483MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Traffic] OSRM → congestion 81%
+[AQI] Open-Meteo → AQI 30
+[Weather] Open-Meteo → 8.6°C
+[Energy] Open-Meteo proxy → 483MW, 17% renewable
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.6°C | 483MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 483MW, 17% renewable
+[Weather] Open-Meteo → 8.6°C
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.6°C | 483MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 483MW, 17% renewable
+[Weather] Open-Meteo → 8.6°C
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.6°C | 483MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Weather] Open-Meteo → 8.6°C
+[Traffic] OSRM → congestion 81%
+[AQI] Open-Meteo → AQI 30
+[Energy] Open-Meteo proxy → 483MW, 17% renewable
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.6°C | 483MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 483MW, 17% renewable
+[Weather] Open-Meteo → 8.6°C
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.6°C | 483MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 483MW, 17% renewable
+[Weather] Open-Meteo → 8.6°C
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.6°C | 483MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 483MW, 17% renewable
+[Weather] Open-Meteo → 8.6°C
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.6°C | 483MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.6°C
+[Energy] Open-Meteo proxy → 483MW, 17% renewable
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.6°C | 483MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.6°C
+[Energy] Open-Meteo proxy → 483MW, 17% renewable
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.6°C | 483MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Energy] Open-Meteo proxy → 483MW, 17% renewable
+[Weather] Open-Meteo → 8.6°C
+[Traffic] OSRM → congestion 81%
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.6°C | 483MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Weather] Open-Meteo → 8.6°C
+[AQI] Open-Meteo → AQI 30
+[Energy] Open-Meteo proxy → 483MW, 17% renewable
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Traffic] OSRM → congestion 81%
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.6°C | 483MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[Traffic] OSRM → congestion 81%
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Traffic] OSRM → congestion 81%
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Traffic] OSRM → congestion 81%
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[Traffic] OSRM → congestion 81%
+[Transit] Using cached data for 40.713,-74.006
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Traffic] OSRM → congestion 81%
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+[Socket] Client disconnected: sOJM9rKf1XXn992AAAAB
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[AQI] Open-Meteo → AQI 30
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[Traffic] OSRM → congestion 81%
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Traffic] OSRM → congestion 81%
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.7°C
+[Transit] Using cached data for 40.713,-74.006
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Traffic] OSRM → congestion 81%
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Weather] Open-Meteo → 8.7°C
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Traffic] OSRM → congestion 81%
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Weather] Open-Meteo → 8.7°C
+[Traffic] OSRM → congestion 81%
+[AQI] Open-Meteo → AQI 30
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[Traffic] OSRM → congestion 81%
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[Traffic] OSRM → congestion 81%
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Traffic] OSRM → congestion 81%
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[AQI] Open-Meteo → AQI 30
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Weather] Open-Meteo → 8.7°C
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Transit] Using cached data for 40.713,-74.006
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[Traffic] OSRM → congestion 81%
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Traffic] OSRM → congestion 81%
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[Traffic] OSRM → congestion 81%
+[Transit] Using cached data for 40.713,-74.006
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Traffic] OSRM → congestion 81%
+[Transit] Using cached data for 40.713,-74.006
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Transit] Using cached data for 40.713,-74.006
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[Traffic] OSRM → congestion 81%
+[AQI] Open-Meteo → AQI 30
+[Transit] Using cached data for 40.713,-74.006
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Transit] Using cached data for 40.713,-74.006
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Traffic] OSRM → congestion 81%
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Traffic] OSRM → congestion 81%
+[AQI] Open-Meteo → AQI 30
+[Weather] Open-Meteo → 8.7°C
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Traffic] OSRM → congestion 81%
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Traffic] OSRM → congestion 81%
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Traffic] OSRM → congestion 81%
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[AQI] Open-Meteo → AQI 30
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Traffic] OSRM → congestion 81%
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Traffic] OSRM → congestion 81%
+[AQI] Open-Meteo → AQI 30
+[Weather] Open-Meteo → 8.7°C
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[Traffic] OSRM → congestion 81%
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[Traffic] OSRM → congestion 81%
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+[Socket] Client disconnected: JbTbmydVr-fqLYyvAAAD
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.7°C
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.7°C
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.7°C
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[AQI] Open-Meteo → AQI 30
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Weather] Open-Meteo → 8.7°C
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[Transit] Using cached data for 40.713,-74.006
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.7°C
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Traffic] OSRM → congestion 81%
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[Traffic] OSRM → congestion 81%
+[AQI] Open-Meteo → AQI 30
+[Transit] Using cached data for 40.713,-74.006
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[AQI] Open-Meteo → AQI 30
+[Traffic] OSRM → congestion 81%
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Weather] Open-Meteo → 8.7°C
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[AQI] Open-Meteo → AQI 30
+[Traffic] OSRM → congestion 81%
+[Transit] OSM Overpass → 304 stops, 1.8min delay
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Energy] Open-Meteo proxy → 473MW, 15% renewable
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Socket] Client connected: J2v_E__JPbOZGw88AAAG
+
+======================================================
+[City Change Request] Targeted: "Dharmapuri" [12.132492, 78.195566]
+======================================================
+
+[CityPulse] ─── Syncing data for "Dharmapuri" [12.132492, 78.195566] ───
+[Energy] Open-Meteo proxy → 561MW, 29% renewable
+[Weather] Open-Meteo → 33°C
+[AQI] Open-Meteo → AQI 72
+[Traffic] OSRM → congestion 46%
+[Transit] Using cached data for 40.713,-74.006
+[CityPulse] ─── Sync complete: Traffic 81% | AQI 30 | 8.7°C | 473MW | Delay 1.8min ───
+[Socket] Client disconnected: J2v_E__JPbOZGw88AAAG
+[Socket] Client connected: xfdv4Ffph8GzPwNQAAAJ
+
+======================================================
+[City Change Request] Targeted: "Dharmapuri" [12.132492, 78.195566]
+======================================================
+
+[CityPulse] ─── Syncing data for "Dharmapuri" [12.132492, 78.195566] ───
+[Socket] Client disconnected: xfdv4Ffph8GzPwNQAAAJ
+
+[CityPulse] ─── Syncing data for "Dharmapuri" [12.132492, 78.195566] ───
+[Weather] Open-Meteo → 33°C
+[Energy] Open-Meteo proxy → 561MW, 29% renewable
+[AQI] Open-Meteo → AQI 72
+[Traffic] OSRM → congestion 46%
+[Transit] OSM Overpass → 0 stops, 1.2min delay
+[CityPulse] ─── Sync complete: Traffic 46% | AQI 72 | 33°C | 561MW | Delay 1.2min ───
+[Transit] OSM Overpass → 0 stops, 1.2min delay
+[CityPulse] ─── Sync complete: Traffic 46% | AQI 72 | 33°C | 561MW | Delay 1.2min ───
+[City Change Done] — Sub-systems relocated strictly to API feeds for "Dharmapuri"
+[City Change Done] — Sub-systems relocated strictly to API feeds for "Dharmapuri"
+[Weather] Open-Meteo → 33°C
+[Energy] Open-Meteo proxy → 561MW, 29% renewable
+[AQI] Open-Meteo → AQI 72
+[Traffic] OSRM → congestion 46%
+[Socket] Client connected: MG2jm47HyrCtNUD3AAAM
+[Transit] Using cached data for 12.132,78.196
+[CityPulse] ─── Sync complete: Traffic 46% | AQI 72 | 33°C | 561MW | Delay 1.2min ───
+
+[CityPulse] ─── Syncing data for "Dharmapuri" [12.132492, 78.195566] ───
+[Socket] Client connected: tSSCpw0IpRycPPjyAAAP
+
+======================================================
+[City Change Request] Targeted: "Dharmapuri" [12.132492, 78.195566]
+======================================================
+
+[CityPulse] ─── Syncing data for "Dharmapuri" [12.132492, 78.195566] ───
+[Weather] Open-Meteo → 33°C
+[Weather] Open-Meteo → 33°C
+[Energy] Open-Meteo proxy → 561MW, 29% renewable
+[Energy] Open-Meteo proxy → 561MW, 29% renewable
+[AQI] Open-Meteo → AQI 72
+[AQI] Open-Meteo → AQI 72
+[Traffic] OSRM → congestion 46%
+[Traffic] OSRM → congestion 46%
+[Transit] Using cached data for 12.132,78.196
+[CityPulse] ─── Sync complete: Traffic 46% | AQI 72 | 33°C | 561MW | Delay 1.2min ───
+
+[CityPulse] ─── Syncing data for "Dharmapuri" [12.132492, 78.195566] ───
+[AQI] Open-Meteo → AQI 72
+[Weather] Open-Meteo → 33°C
+[Energy] Open-Meteo proxy → 561MW, 29% renewable
+[Transit] Using cached data for 12.132,78.196
+[CityPulse] ─── Sync complete: Traffic 46% | AQI 72 | 33°C | 561MW | Delay 1.2min ───
+[City Change Done] — Sub-systems relocated strictly to API feeds for "Dharmapuri"
+
+======================================================
+[City Change Request] Targeted: "New York" [40.7128, -74.006]
+======================================================
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+
+======================================================
+[City Change Request] Targeted: "New York" [40.7128, -74.006]
+======================================================
+
+[CityPulse] ─── Syncing data for "New York" [40.7128, -74.006] ───
+[Traffic] OSRM → congestion 81%
+[Weather] Open-Meteo → 8.7°C
+[AQI] Open-Meteo → AQI 30
+[Energy] Open-Meteo proxy → 473MW, 15% renewable

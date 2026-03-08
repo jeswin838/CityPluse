@@ -1,0 +1,27 @@
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+[Redis Emulation] In-memory cache initialized
+[CityPulse] Server running on port 5000
+MongoDB Connected: localhost
+[Startup] Fetching initial global telemetries...
+[Data Ingestion] Pulling live API data for [12.145613, 78.113222] - New York
+[Data Ingestion] Synced: Traffic(45%), AQI(71), Temp(26.9°C), Energy(455MW)
+[Kafka Emulation] Consumer registered for topic: traffic
+[Kafka Emulation] Consumer registered for topic: air_quality
+[Kafka Emulation] Consumer registered for topic: transport
+[Kafka Emulation] Consumer registered for topic: energy
+[Kafka Emulation] Consumer registered for topic: environment
+[Orchestration Engine] Real external API polling loop active. Streaming every 8s.
+Client connected: YGfbWfHOMhkR6bebAAAC
+C:\Users\jeswi\.gemini\antigravity\scratch\citypulse\backend\server.js:50
+    const snap = getCurrentRealData();
+                 ^
+
+TypeError: getCurrentRealData is not a function
+    at Namespace.<anonymous> (C:\Users\jeswi\.gemini\antigravity\scratch\citypulse\backend\server.js:50:18)
+    at Namespace.emit (node:events:508:28)
+    at Namespace.emitReserved (C:\Users\jeswi\.gemini\antigravity\scratch\citypulse\backend\node_modules\socket.io\dist\typed-events.js:56:22)
+    at Namespace._doConnect (C:\Users\jeswi\.gemini\antigravity\scratch\citypulse\backend\node_modules\socket.io\dist\namespace.js:279:14)
+    at C:\Users\jeswi\.gemini\antigravity\scratch\citypulse\backend\node_modules\socket.io\dist\namespace.js:241:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:84:11)
+
+Node.js v25.2.1
